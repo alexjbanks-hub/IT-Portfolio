@@ -11,6 +11,8 @@ This portfolio shows hands-on projects from my coursework.
 **Contact:** https://linkedin.com/in/alexbanx
  
 ## Projects
+
+- [01 – Build a Linux VM: Pop!_OS in VirtualBox](01-linux-vm-popos/)
  
 (Projects coming soon)
 
