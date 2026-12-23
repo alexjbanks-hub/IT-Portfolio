@@ -94,5 +94,5 @@ I took a snapshot of the VM (`vm-snapshot.png`) to save a clean state so I can r
 Using `sudo` taught me how Linux grants temporary administrator privileges only when needed rather than running everything as root. On a real work laptop, I would keep routine security updates enabled and be more careful about keeping production/work environments clean and documented.
 
  
-(Projects coming soon)
+(More projects coming soon)
 
