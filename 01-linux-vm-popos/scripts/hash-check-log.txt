@@ -1,0 +1,44 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261222172700
+Username: STORM\alexl
+RunAs User: STORM\alexl
+Configuration Name: 
+Machine: STORM (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 11736
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\alexl\Desktop\PerScholas\GitHub\01-linux-vm-popos\scripts\hash-check-log.txt
+PS C:\Users\alexl> cd $HOME\Downloads
+PS C:\Users\alexl\Downloads> dir *.iso
+PS C:\Users\alexl\Downloads> cd "$HOME\Desktop\PerScholas\GitHub"
+PS C:\Users\alexl\Desktop\PerScholas\GitHub> dir *.iso
+
+
+    Directory: C:\Users\alexl\Desktop\PerScholas\GitHub
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        12/22/2026   4:32 PM     3087007744 pop-os_26.04_amd64_generic_9.iso
+
+
+PS C:\Users\alexl\Desktop\PerScholas\GitHub> Get-FileHash .\pop-os_26.04_amd64_generic_9.iso
+
+Algorithm       Hash
+---------       ----
+SHA256          6BE1BC1AEC9A623D3C2EF766EF6A985ECA24915B2F62F3CF4AFF5C103245...
+
+
+PS C:\Users\alexl\Desktop\PerScholas\GitHub> (Get-FileHash .\pop-os_26.04_amd64_generic_9.iso).Hash -eq "6be1bc1aec9a623d3c2ef766ef6a985eca24915b2f62f3cf4aff5c1032450e11"
+True
+PS C:\Users\alexl\Desktop\PerScholas\GitHub> (Get-FileHash .\pop-os_26.04_amd64_generic_9.iso).Hash -eq "123"
+False
